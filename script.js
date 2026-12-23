@@ -1746,7 +1746,7 @@ function initWishes() {
 
   if (!deck) return;
 
-  const BLESSING_NUMBERS = ['917416637469', '917207636288'];
+  const BLESSING_NUMBERS = ['917207636288', '918299339871'];
   const LOCAL_WISHES_KEY = 'sk_local_wishes';
 
   function loadLocalWishes() {
